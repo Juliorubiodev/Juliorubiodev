@@ -9,7 +9,7 @@ Right now I’m **open to work** (remote/hybrid) and also building personal proj
 
 ## A bit about me
 
-- 🔭 I’m currently working on **Inku** and **Vicious** (a habit-gamification app). More details soon.
+- 🔭 I’m currently working on **Anizen** and **CEDE**. More details soon.
 - 🌱 I’m currently learning more about cloud architecture, AI-powered features, and better product thinking.
 - 👯 I’m looking to collaborate on web/mobile products, startup ideas, and dev-focused tools.
 - 🤔 I’m looking for help with product growth, distribution, and indie shipping strategies.
@@ -83,19 +83,3 @@ If you’re hiring for:
 
 > Building useful things, one iteration at a time.
 
-
-
-<!--
-**Juliorubiodev/Juliorubiodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
