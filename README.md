@@ -26,7 +26,7 @@ I like building digital products that feel useful, simple, and a little fun.
 | Project | What it does | Stack |
 |---|---|---|
 | **Anizen** 🔒 | Native Android app to discover and track anime. *Coming soon to Google Play.* | Kotlin, Jetpack Compose, Firebase |
-| **CEDE** 🔒 | Website and admin panel for a school in Colombia. Client project. | Next.js, PostgreSQL, Prisma |
+| **[CEDE](https://cedeeducation.com)** 🔒 | Website and admin panel for a school in Colombia. Client project, now live. | Next.js, PostgreSQL, Prisma |
 | **[Okarina](https://play.google.com/store/apps/details?id=com.animotion.okarina)** | Anime music app, available on Google Play. | Flutter, BLoC |
 | **Tornimaq ERP** 🔒 | Custom ERP and private cloud for a hardware store. | React, Node.js, PostgreSQL |
 | **[World Cup 2026 Predictor](https://github.com/Juliorubiodev/worldcup2026-predictor)** | Predicts match scores and simulates the whole tournament. I used it in a prediction pool with other devs and **finished 1st** 🏆 | Python, SciPy, Flask, Docker |
